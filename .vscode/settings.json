@@ -1,0 +1,30 @@
+{
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.project.sourcePaths": [
+        "9 — Linear search in a 2D matrix",
+        "8 — Print all numbers from 1 to n using recursion",
+        "7 — Tower of Hanoi",
+        "6 — Fibonacci series using iteration & recursion",
+        "5 — Factorial using iteration and recursion",
+        "4 — Find max and min of an array",
+        "3 — Addition and multiplication of two 2D arrays",
+        "24. BFS of Graph",
+        "23.Binary search tree",
+        "22. Tree Traversals",
+        "21. Circular Queue Using Array",
+        "20. Stack Using Array",
+        "2 — Reverse an array",
+        "19. Circular Linked List",
+        "18. Doubly Linked List",
+        "17. Menu-Driven Single Linked List",
+        "16-Merge Sort",
+        "15 — Quick Sort",
+        "14 — Insertion Sort",
+        "13 — Selection Sort",
+        "12 — Bubble Sort",
+        "11 — First & Last Occurrence in a Sorted Array",
+        "10 — Binary Search in Array",
+        "1 — Insert & delete an element",
+        "25 . DFS of Graph"
+    ]
+}
